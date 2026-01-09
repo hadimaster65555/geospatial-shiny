@@ -1,0 +1,26 @@
+{
+    "id": "25990941",
+    "path": "~/Documents/hadi_project/geospatial-shiny/Dockerfile",
+    "project_path": "Dockerfile",
+    "type": "dockerfile",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1767967735253.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "36,71",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1767971211,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1767971211766,
+    "read_only": false,
+    "read_only_alternatives": []
+}
